@@ -1,0 +1,48 @@
+[
+  {
+    "id": "aadhaarNumber",
+    "label": "1. Aadhaar Number / आधार संख्या",
+    "type": "text",
+    "maxLength": 12,
+    "placeholder": "Enter 12-digit Aadhaar number",
+    "validation": {
+      "required": true,
+      "pattern": "^\\d{12}$",
+      "errorMessage": "Aadhaar number must be exactly 12 digits."
+    },
+    "helperText": "Aadhaar number shall be required for Udyam Registration."
+  },
+  {
+    "id": "entrepreneurName",
+    "label": "2. Name of Entrepreneur / उद्यमी का नाम",
+    "type": "text",
+    "placeholder": "Name as per Aadhaar",
+    "validation": {
+      "required": true,
+      "pattern": "^[A-Za-z\\s]{3,}$",
+      "errorMessage": "Name must be at least 3 characters long."
+    }
+  },
+  {
+    "id": "consent",
+    "label": "I, the holder of the above Aadhaar, hereby give my consent to Ministry of MSME, Government of India...",
+    "type": "checkbox",
+    "validation": {
+      "required": true,
+      "errorMessage": "Consent is required."
+    }
+  },
+  {
+    "id": "otp",
+    "label": "3. Enter OTP / ओटीपी दर्ज करें",
+    "type": "text",
+    "maxLength": 6,
+    "placeholder": "Enter OTP",
+    "showOnOtpSent": true,
+    "validation": {
+      "required": true,
+      "pattern": "^\\d{6}$",
+      "errorMessage": "Please enter a valid 6-digit OTP."
+    }
+  }
+]
